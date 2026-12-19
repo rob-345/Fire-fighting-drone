@@ -1,0 +1,78 @@
+{
+  "boolean_ms": 4904.037,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 93,
+  "count": 0,
+  "interferences": [],
+  "ms": 943.232,
+  "pairs_below_threshold": 0,
+  "pairs_candidate": 125,
+  "pairs_cleared": 17,
+  "pairs_excluded": 0,
+  "pairs_intersected": 108,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "CP04 mounting plate and bosses",
+      "b": "CP05 vented CM5 shell",
+      "boolean_ms": 266.923,
+      "ms": 266.935,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "EO02 shared bridge",
+      "b": "Bottom plate",
+      "boolean_ms": 245.821,
+      "ms": 245.833,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "LG01 saddle plate",
+      "b": "LG03 socket A",
+      "boolean_ms": 142.467,
+      "ms": 142.475,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "LG01 saddle plate",
+      "b": "LG03 socket F",
+      "boolean_ms": 142.307,
+      "ms": 142.312,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "CR01 Upper deck",
+      "b": "CR04 upper bond 3",
+      "boolean_ms": 125.355,
+      "ms": 125.36,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "LG02 spacer 90",
+      "b": "Bottom plate",
+      "boolean_ms": 114.32,
+      "ms": 114.325,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "CR01 Upper deck",
+      "b": "CR04 upper bond 4",
+      "boolean_ms": 111.847,
+      "ms": 111.852,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Bottom plate",
+      "b": "SP01 frame post 90",
+      "boolean_ms": 95.072,
+      "ms": 95.08,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 8,
+  "truncated": false,
+  "unchecked": []
+}

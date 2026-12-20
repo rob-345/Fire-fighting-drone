@@ -1,12 +1,20 @@
 # Fire-fighting Drone
 
-An open hardware project by [rob-345](https://github.com/rob-345) for a six-rotor firefighting research aircraft. This engineering preview shares the original mechanical designs for the frame, landing gear, battery tray, four-position carrier, sensor bracket and onboard computer enclosure.
+An open hardware project by [rob-345](https://github.com/rob-345) for a six-rotor firefighting research aircraft.
 
-![SolidCraft view of the six radial spars, centre plates, skids and carrier in the deployed position](Preview.png)
+![Assembled hexacopter with six extended propellers, twin batteries on top and a loaded carrier between the landing skids](Assembled.jpg)
+
+*Render of the full SolidCraft assembly with four 150 mm fire suppression balls. Some purchased components are shown as simplified models.*
+
+## What's in the CAD files
 
 **27 part codes · 93 installed solids · millimetres · Z up**
 
-The gaps between the arm tubes and the centre plates are where the purchased folding hinges fit. The model shows the custom parts in their installed positions. The [supplier guide](Suppliers.md) identifies the hinges, drives, electronics and other equipment represented separately in the full aircraft.
+This engineering preview includes the original designs for the frame, landing gear, battery tray, four-position carrier, sensor bracket and onboard computer enclosure. The [supplier guide](Suppliers.md) links to the purchased components shown in the render.
+
+![SolidCraft view of the six radial spars, centre plates, skids and carrier in the deployed position](Preview.png)
+
+*The public CAD files show the custom parts in their installed positions. The gaps between the arm tubes and the centre plates accommodate the folding hinges.*
 
 ## Open the design
 
@@ -38,7 +46,7 @@ The **25 kg takeoff mass is a target**. The complete aircraft still has unweighe
 Original mechanical design © 2026 [rob-345](https://github.com/rob-345/Fire-fighting-drone).
 
 - The CAD files and design generator use the [CERN Open Hardware Licence v2, Permissive](LICENSE).
-- The original documentation, preview and check data use [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt).
+- The original documentation, images and check data use [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt).
 - The [attribution notice](NOTICE) and [author credit](AUTHORS.md) travel with the design. Third-party products, drawings and brands retain their own terms.
 
 To verify a downloaded copy, run `shasum -a 256 -c SHA256SUMS` in the repository root.
